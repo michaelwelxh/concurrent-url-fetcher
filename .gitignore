@@ -39,3 +39,13 @@ java/demo/build/
 
 ### VS Code ###
 java/demo/.vscode/
+
+
+
+#### type scipt 
+node_modules/
+dist/
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
