@@ -21,7 +21,7 @@ func hello(w http.ResponseWriter, req *http.Request) { // Defines the function t
 func headers(w http.ResponseWriter, req *http.Request) { // Defines the function that handles requests to /headers.
 
 	for name, headers := range req.Header { // loop through every httpp header sent by client
-		for _, h := range headers { // Loops through the values associated with each header.
+		for _, h := range headers { // loops though every value sent
 			fmt.Fprintf(w, "%v: %v\n", name, h) // writes each header name and values ott the response
 		}
 	}

@@ -3,3 +3,39 @@
 # additional unix outputs
 /bin/
 /dist/
+
+
+### sprinboot
+java/demo/HELP.md
+java/demo/target/
+java/demo/.mvn/wrapper/maven-wrapper.jar
+!java/demo/**/src/main/**/target/
+!java/demo/**/src/test/**/target/
+
+### STS ###
+java/demo/.apt_generated
+java/demo/.classpath
+java/demo/.factorypath
+java/demo/.project
+java/demo/.settings
+java/demo/.springBeans
+java/demo/.sts4-cache
+
+### IntelliJ IDEA ###
+java/demo/.idea
+java/demo/*.iws
+java/demo/*.iml
+java/demo/*.ipr
+
+### NetBeans ###
+java/demo/nbproject/private/
+java/demo/nbbuild/
+java/demo/dist/
+java/demo/nbdist/
+java/demo/.nb-gradle/
+java/demo/build/
+!java/demo/**/src/main/**/build/
+!java/demo/**/src/test/**/build/
+
+### VS Code ###
+java/demo/.vscode/
