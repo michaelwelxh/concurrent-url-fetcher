@@ -1,0 +1,5 @@
+*.exe
+
+# additional unix outputs
+/bin/
+/dist/
