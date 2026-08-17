@@ -12,6 +12,11 @@ go version go1.26.6 windows/amd64
 '''
 
 ### Node.js Version 
-'''
-v20.6.0
-'''
+v24.19.0
+
+### npm Version 
+12.0.2
+
+
+### spring boot initaliser
+https://start.spring.io/
